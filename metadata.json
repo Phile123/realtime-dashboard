@@ -1,0 +1,5 @@
+{
+  "name": "Industrial Electrical Project Manager AI",
+  "description": "A comprehensive project management system for electrical engineering students, featuring AI-powered diagnosis for technical issues and project advising using Gemini API.",
+  "requestFramePermissions": []
+}
